@@ -5,16 +5,16 @@
 %global __jar_repack %{nil}
 %define __brp_check_rpaths %{nil}
 
-%global eclipse_release 2026-09
-%global sha512_x86_64 4eb8e08c76c4ceced064d2c39f2f6a3648948ac471a6f6b05ccd05b5a3762d933efd576b33ac58a3ae494d7d740b2c006ab36d4cc6cd992a69eb2a04b4a55973
-%global sha512_aarch64 b0d6fbb638d1338bd317f6d2072ff7574f3f4ab922c874689fe2a6493f5029f3dbc5dc2a05e31299894d23bcefeada40a8c58f76f9f09430cf0ff1bbfcb8ec80
+%global eclipse_release 2026-12
+%global sha512_x86_64 15f6b760ce235a0b7a8cae8b1e7e54535635b3a8f49172dab455cf0386093cdc729851fe5b555af2804704e8196a38f0d7b739ad98c7d6b7164c8678808becf5
+%global sha512_aarch64 276a5e217de94af1f8c07280bd8860e38b5b06836b625c7603e1091b0f259c78f23422a421102a59720c2425eb3a4fb620fb440a236db49a0a68fe53efccc2d2
 %global app_id org.eclipse.Installer
 %global __requires_exclude_from ^%{_libexecdir}/%{name}/.*$
 %global __provides_exclude_from ^%{_libexecdir}/%{name}/.*$
 
 Name:           eclipse-installer
-Version:        2026.09
-Release:        2%{?dist}
+Version:        2026.12
+Release:        1%{?dist}
 Summary:        Install Eclipse IDE packages using the official Eclipse Installer
 License:        EPL-2.0 AND GPL-2.0-only WITH Classpath-exception-2.0
 URL:            https://www.eclipse.org/downloads/
