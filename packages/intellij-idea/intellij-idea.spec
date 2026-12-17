@@ -5,14 +5,14 @@
 %global __jar_repack %{nil}
 %define __brp_check_rpaths %{nil}
 
-%global sha256_x86_64 30eac75e89954ac893a984cd68160cece40fdab7e591934663e4daa1d51531b9
-%global sha256_aarch64 1b72934cb289ffe2b711cc3c19d41c85831c93e24128f4b309a3094a752622e5
+%global sha256_x86_64 e30fbeb02124debc3018b68ab1b272943e8ccbd48e5ac466d0bfefca190717b5
+%global sha256_aarch64 21546101fd3bf8dc7aee646b4137b660e79e7528beaea153454c722ad5b1a8a1
 %global app_id com.jetbrains.IntelliJIDEA
 %global __requires_exclude_from ^%{_libexecdir}/%{name}/.*$
 %global __provides_exclude_from ^%{_libexecdir}/%{name}/.*$
 
 Name:           intellij-idea
-Version:        2026.3.1
+Version:        2026.3.2
 Release:        1%{?dist}
 Summary:        Open-source IDE for Java and Kotlin development
 License:        Apache-2.0 AND GPL-2.0-only WITH Classpath-exception-2.0
